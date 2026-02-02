@@ -51,5 +51,5 @@ I am a **Full Stack Developer** with over 4 years of experience, specializing in
 <div align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rakibulcodes&show_icons=true&theme=onedark&hide_border=true&count_private=true" alt="Github Stats" />
   <br/>
-  <img src="[https://streak-stats.demolab.com/?user=rakibulcodes&theme=onedark&hide_border=true](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rakibulcodes&layout=compact&theme=onedark&hide_border=true&langs_count=6)" alt="Streak" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rakibulcodes&layout=compact&theme=onedark&hide_border=true&langs_count=6" alt="Top Languages" />
 </div>
